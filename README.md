@@ -13,6 +13,7 @@
 | **LLCOM** | 可运行 Lua 脚本的高自由度串口调试工具，自定义数据解析、自动应答、协议模拟 | <a href="https://modbus.im/tools/llcom/" target="_blank" rel="noopener">查看详情</a> |
 | **COMTool** | Python 跨平台串口调试助手，支持 Windows/Linux/macOS/树莓派，实时波形绘制 | <a href="https://modbus.im/tools/comtool/" target="_blank" rel="noopener">查看详情</a> |
 | **web-serial-debug** | 浏览器端串口调试工具，基于 Web Serial API，打开网页就能用 | <a href="https://modbus.im/tools/web-serial-debug/" target="_blank" rel="noopener">查看详情</a> |
+| **PLCCalcs** | 零安装纯浏览器端 Modbus RTU CRC-16 帧校验、IEEE-754 32位浮点数四字节序（ABCD/CDAB/BADC/DCBA）转换与 RS-485 波特率线长计算器 | [打开工具](https://plccalcs.com/modbus-crc16-calculator/) |
 | **Serial Monitor** | 多串口通道管理工具，独立配置、颜色区分终端输出，适合多设备联调 | <a href="https://modbus.im/tools/serial-monitor/" target="_blank" rel="noopener">查看详情</a> |
 | **SuperCom** | 多串口监听和虚拟串口模拟工具，HEX 自动校验，GitHub 1300+ Star | <a href="https://modbus.im/tools/supercom/" target="_blank" rel="noopener">查看详情</a> |
 | **Serial Tool** | Python 串口调试工具，支持协议验证规则、自动化测试序列和调试日志导出 | <a href="https://modbus.im/tools/serial-tool/" target="_blank" rel="noopener">查看详情</a> |
